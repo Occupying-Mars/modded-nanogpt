@@ -2,3 +2,8 @@ fineweb10B/
 pylog124M/
 __pycache__/
 logs/
+data/
+teacher.pt
+plan.md 
+.venv/
+
